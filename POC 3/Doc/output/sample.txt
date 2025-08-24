@@ -1,0 +1,7 @@
+
+--- Page/Sheet Sheet1 ---
+Item,Qty,Price
+Laptop,2,800
+Mouse,5,20
+Keyboard,3,30
+

@@ -1,0 +1,101 @@
+order_id,customer_id,order_value,shipping_address,billing_address,device,payment_mode,timestamp
+NEW0001,CUST0074,29458,"520 Howrah, Kolkata","106 Dum Dum, Kolkata",laptop,UPI,2025-07-13 23:00:24.782100
+NEW0002,CUST0072,23560,"874 Adyar, Chennai","874 Adyar, Chennai",mobile,card,2025-08-05 02:25:49.782100
+NEW0003,CUST0030,33522,"293 HSR Layout, Bangalore","377 Adyar, Chennai",laptop,card,2025-07-10 12:13:42.782100
+NEW0004,CUST0072,21060,"874 Adyar, Chennai","874 Adyar, Chennai",mobile,card,2025-07-17 10:08:43.782100
+NEW0005,CUST0005,15580,"341 Adyar, Chennai","341 Adyar, Chennai",mobile,card,2025-07-26 03:55:24.782100
+NEW0006,CUST0024,22917,"152 T Nagar, Chennai","671 Hitech City, Hyderabad",laptop,UPI,2025-07-22 11:48:17.782100
+NEW0007,CUST0016,4331,"79 Adyar, Chennai","713 Janakpuri, Delhi",mobile,card,2025-07-17 02:34:24.782100
+NEW0008,CUST0028,23194,"19 T Nagar, Chennai","291 Banjara Hills, Hyderabad",laptop,card,2025-07-15 03:21:44.782100
+NEW0009,CUSTNEW0009,47656,"618 Borivali, Mumbai","618 Borivali, Mumbai",laptop,UPI,2025-08-06 16:29:48.782100
+NEW0010,CUST0055,20043,"601 Jayanagar, Bangalore","230 Lajpat Nagar, Delhi",laptop,card,2025-07-22 10:18:10.782100
+NEW0011,CUST0030,32461,"377 Adyar, Chennai","377 Adyar, Chennai",laptop,card,2025-07-22 17:23:55.782100
+NEW0012,CUST0020,30180,"507 Dum Dum, Kolkata","85 Karol Bagh, Delhi",laptop,UPI,2025-07-11 09:43:07.782100
+NEW0013,CUST0022,1887,"861 Shivaji Nagar, Pune","861 Shivaji Nagar, Pune",laptop,UPI,2025-07-24 08:31:06.782100
+NEW0014,CUST0081,7889,"836 Banjara Hills, Hyderabad","532 Velachery, Chennai",mobile,COD,2025-07-15 18:26:53.782100
+NEW0015,CUST0094,39770,"974 Gachibowli, Hyderabad","974 Gachibowli, Hyderabad",mobile,UPI,2025-07-11 16:27:49.782100
+NEW0016,CUST0066,2863,"502 Secunderabad, Hyderabad","502 Secunderabad, Hyderabad",mobile,UPI,2025-08-05 12:54:10.782100
+NEW0017,CUST0093,6867,"797 Connaught Place, Delhi","797 Connaught Place, Delhi",mobile,UPI,2025-08-01 19:35:56.782100
+NEW0018,CUST0074,29458,"520 Howrah, Kolkata","520 Howrah, Kolkata",laptop,UPI,2025-07-21 08:37:27.782100
+NEW0019,CUST0021,4108,"141 Whitefield, Bangalore","141 Whitefield, Bangalore",laptop,UPI,2025-07-24 20:45:13.782100
+NEW0020,CUST0087,45974,"612 HSR Layout, Bangalore","91 Howrah, Kolkata",laptop,card,2025-07-15 18:42:45.782100
+NEW0021,CUST0029,9579,"84 Malleswaram, Bangalore","720 Behala, Kolkata",mobile,card,2025-07-14 02:41:38.782100
+NEW0022,CUST0073,34172,"18 Tollygunge, Kolkata","18 Tollygunge, Kolkata",laptop,card,2025-07-23 02:59:13.782100
+NEW0023,CUST0032,47242,"581 Kukatpally, Hyderabad","696 Madhapur, Hyderabad",laptop,card,2025-07-15 12:26:02.782100
+NEW0024,CUST0040,32514,"319 Dwarka, Delhi","319 Dwarka, Delhi",mobile,card,2025-07-28 16:37:05.782100
+NEW0025,CUST0096,23005,"597 Velachery, Chennai","597 Velachery, Chennai",mobile,card,2025-07-28 15:12:47.782100
+NEW0026,CUST0016,3569,"79 Adyar, Chennai","713 Janakpuri, Delhi",mobile,COD,2025-07-26 15:08:43.782100
+NEW0027,CUST0025,32444,"456 Jayanagar, Bangalore","456 Jayanagar, Bangalore",mobile,card,2025-07-24 14:30:17.782100
+NEW0028,CUST0021,4108,"596 Bandra, Mumbai","942 Salt Lake, Kolkata",mobile,card,2025-08-02 09:56:55.782100
+NEW0029,CUST0044,20320,"714 Janakpuri, Delhi","714 Janakpuri, Delhi",laptop,card,2025-07-31 00:47:31.782100
+NEW0030,CUST0032,19974,"581 Kukatpally, Hyderabad","696 Madhapur, Hyderabad",laptop,card,2025-08-04 06:57:16.782100
+NEW0031,CUST0054,38152,"200 Park Street, Kolkata","200 Park Street, Kolkata",mobile,UPI,2025-07-20 14:56:10.782100
+NEW0032,CUST0090,38781,"959 Indiranagar, Bangalore","418 Baner, Pune",laptop,card,2025-07-25 07:51:32.782100
+NEW0033,CUST0021,37267,"141 Whitefield, Bangalore","141 Whitefield, Bangalore",mobile,UPI,2025-07-17 03:19:12.782100
+NEW0034,CUST0080,5360,"197 Behala, Kolkata","197 Behala, Kolkata",laptop,COD,2025-07-24 18:22:38.782100
+NEW0035,CUST0085,34226,"518 Indiranagar, Bangalore","518 Indiranagar, Bangalore",mobile,card,2025-07-31 18:33:46.782100
+NEW0036,CUST0006,46612,"315 T Nagar, Chennai","740 Wakad, Pune",mobile,UPI,2025-08-07 03:28:04.782100
+NEW0037,CUST0054,38152,"200 Park Street, Kolkata","200 Park Street, Kolkata",mobile,UPI,2025-07-29 02:45:47.782100
+NEW0038,CUST0095,48989,"476 Whitefield, Bangalore","476 Whitefield, Bangalore",mobile,card,2025-07-17 22:44:02.782100
+NEW0039,CUST0017,21169,"30 Andheri, Mumbai","30 Andheri, Mumbai",mobile,UPI,2025-07-30 05:09:59.782100
+NEW0040,CUST0065,9772,"766 Hinjewadi, Pune","766 Hinjewadi, Pune",mobile,UPI,2025-07-23 08:24:28.782100
+NEW0041,CUST0080,5360,"197 Behala, Kolkata","197 Behala, Kolkata",laptop,COD,2025-07-20 20:20:20.782100
+NEW0042,CUST0042,5726,"458 Anna Nagar, Chennai","458 Anna Nagar, Chennai",laptop,card,2025-07-17 08:59:03.782100
+NEW0043,CUST0090,38781,"418 Baner, Pune","418 Baner, Pune",laptop,card,2025-08-05 05:33:47.782100
+NEW0044,CUST0018,20851,"873 Hitech City, Hyderabad","666 Connaught Place, Delhi",mobile,card,2025-08-04 03:45:42.782100
+NEW0045,CUST0076,16287,"464 Hadapsar, Pune","447 Madhapur, Hyderabad",mobile,COD,2025-07-29 09:27:13.782100
+NEW0046,CUST0073,45235,"18 Tollygunge, Kolkata","18 Tollygunge, Kolkata",laptop,card,2025-07-28 20:18:34.782100
+NEW0047,CUST0003,46972,"375 Saket, Delhi","375 Saket, Delhi",laptop,card,2025-07-20 15:46:46.782100
+NEW0048,CUST0060,1372,"992 Dadar, Mumbai","808 Saket, Delhi",mobile,UPI,2025-08-03 22:39:48.782100
+NEW0049,CUST0073,45235,"18 Tollygunge, Kolkata","18 Tollygunge, Kolkata",laptop,card,2025-08-05 07:52:34.782100
+NEW0050,CUST0005,36024,"341 Adyar, Chennai","341 Adyar, Chennai",mobile,card,2025-07-15 21:18:08.782100
+NEW0051,CUST0017,21169,"30 Andheri, Mumbai","30 Andheri, Mumbai",mobile,UPI,2025-08-07 18:22:58.782100
+NEW0052,CUST0063,15795,"733 Velachery, Chennai","852 Kothrud, Pune",laptop,UPI,2025-08-01 14:44:00.782100
+NEW0053,CUST0043,38808,"840 Malleswaram, Bangalore","840 Malleswaram, Bangalore",mobile,UPI,2025-07-09 17:48:08.782100
+NEW0054,CUST0069,4174,"332 Behala, Kolkata","332 Behala, Kolkata",laptop,COD,2025-07-20 00:14:23.782100
+NEW0055,CUST0014,41206,"572 Wakad, Pune","921 Hadapsar, Pune",mobile,card,2025-07-27 05:26:38.782100
+NEW0056,CUSTNEW0056,21507,"487 Dadar, Mumbai","80 Lajpat Nagar, Delhi",laptop,COD,2025-08-02 01:44:47.782100
+NEW0057,CUST0042,6751,"458 Anna Nagar, Chennai","384 Salt Lake, Kolkata",laptop,card,2025-08-07 20:14:23.782100
+NEW0058,CUST0069,4174,"332 Behala, Kolkata","332 Behala, Kolkata",laptop,COD,2025-07-27 15:08:54.782100
+NEW0059,CUST0009,17338,"6 Indiranagar, Bangalore","706 Howrah, Kolkata",mobile,COD,2025-07-13 14:54:11.782100
+NEW0060,CUST0074,29458,"346 T Nagar, Chennai","468 Kukatpally, Hyderabad",laptop,UPI,2025-08-06 22:31:44.782100
+NEW0061,CUST0034,19848,"379 Dwarka, Delhi","379 Dwarka, Delhi",laptop,UPI,2025-07-19 17:08:30.782100
+NEW0062,CUST0021,4108,"141 Whitefield, Bangalore","141 Whitefield, Bangalore",laptop,UPI,2025-08-03 21:22:36.782100
+NEW0063,CUST0040,32514,"319 Dwarka, Delhi","319 Dwarka, Delhi",mobile,card,2025-07-10 21:39:14.782100
+NEW0064,CUST0075,3685,"898 Borivali, Mumbai","898 Borivali, Mumbai",laptop,UPI,2025-07-14 15:27:22.782100
+NEW0065,CUST0022,35326,"861 Shivaji Nagar, Pune","861 Shivaji Nagar, Pune",laptop,UPI,2025-07-14 12:59:57.782100
+NEW0066,CUST0037,35125,"279 Connaught Place, Delhi","279 Connaught Place, Delhi",laptop,card,2025-07-23 21:18:03.782100
+NEW0067,CUST0056,16659,"735 HSR Layout, Bangalore","735 HSR Layout, Bangalore",mobile,COD,2025-08-03 13:54:42.782100
+NEW0068,CUST0012,42976,"80 Borivali, Mumbai","80 Borivali, Mumbai",laptop,card,2025-07-27 09:50:12.782100
+NEW0069,CUST0043,38808,"840 Malleswaram, Bangalore","840 Malleswaram, Bangalore",mobile,UPI,2025-07-10 00:21:55.782100
+NEW0070,CUST0006,46612,"182 OMR, Chennai","740 Wakad, Pune",mobile,UPI,2025-07-11 08:36:41.782100
+NEW0071,CUST0098,48601,"285 Dwarka, Delhi","642 Kothrud, Pune",mobile,UPI,2025-07-17 19:35:08.782100
+NEW0072,CUST0022,35326,"861 Shivaji Nagar, Pune","861 Shivaji Nagar, Pune",laptop,UPI,2025-08-06 05:27:35.782100
+NEW0073,CUST0009,25797,"812 Anna Nagar, Chennai","897 Dwarka, Delhi",laptop,card,2025-07-25 18:23:15.782100
+NEW0074,CUST0057,17434,"338 Indiranagar, Bangalore","338 Indiranagar, Bangalore",laptop,UPI,2025-08-07 06:51:00.782100
+NEW0075,CUST0072,21060,"874 Adyar, Chennai","874 Adyar, Chennai",mobile,card,2025-07-14 12:54:57.782100
+NEW0076,CUST0089,29447,"123 Behala, Kolkata","123 Behala, Kolkata",laptop,card,2025-08-03 20:08:45.782100
+NEW0077,CUST0083,23830,"830 Kukatpally, Hyderabad","546 Baner, Pune",laptop,card,2025-08-01 08:36:15.782100
+NEW0078,CUST0039,26624,"22 Koramangala, Bangalore","22 Koramangala, Bangalore",mobile,UPI,2025-08-06 04:10:56.782100
+NEW0079,CUST0020,34745,"85 Karol Bagh, Delhi","644 Baner, Pune",mobile,UPI,2025-08-05 10:32:51.782100
+NEW0080,CUST0002,11712,"303 Banjara Hills, Hyderabad","242 Karol Bagh, Delhi",mobile,card,2025-07-27 04:07:24.782100
+NEW0081,CUST0025,32444,"456 Jayanagar, Bangalore","456 Jayanagar, Bangalore",mobile,card,2025-08-06 09:24:56.782100
+NEW0082,CUST0091,48636,"159 Kothrud, Pune","7 Bandra, Mumbai",mobile,card,2025-07-15 17:18:02.782100
+NEW0083,CUST0083,30472,"536 Hadapsar, Pune","546 Baner, Pune",mobile,UPI,2025-07-17 02:55:57.782100
+NEW0084,CUST0069,4174,"332 Behala, Kolkata","332 Behala, Kolkata",laptop,COD,2025-08-01 03:47:22.782100
+NEW0085,CUST0062,30370,"727 Velachery, Chennai","502 Janakpuri, Delhi",mobile,card,2025-08-03 04:08:36.782100
+NEW0086,CUST0093,6867,"797 Connaught Place, Delhi","797 Connaught Place, Delhi",mobile,UPI,2025-07-21 13:09:12.782100
+NEW0087,CUST0004,31525,"910 Connaught Place, Delhi","910 Connaught Place, Delhi",laptop,card,2025-08-06 15:39:32.782100
+NEW0088,CUST0030,32461,"377 Adyar, Chennai","377 Adyar, Chennai",laptop,card,2025-07-09 23:10:17.782100
+NEW0089,CUST0025,32444,"456 Jayanagar, Bangalore","456 Jayanagar, Bangalore",mobile,card,2025-07-18 13:59:44.782100
+NEW0090,CUST0075,3685,"898 Borivali, Mumbai","898 Borivali, Mumbai",laptop,UPI,2025-07-21 03:07:41.782100
+NEW0091,CUST0047,47577,"609 Hitech City, Hyderabad","609 Hitech City, Hyderabad",laptop,card,2025-08-03 16:21:13.782100
+NEW0092,CUST0059,41534,"832 Behala, Kolkata","832 Behala, Kolkata",mobile,card,2025-07-15 19:22:32.782100
+NEW0093,CUST0093,26736,"797 Connaught Place, Delhi","797 Connaught Place, Delhi",mobile,COD,2025-07-12 02:38:28.782100
+NEW0094,CUST0032,19974,"581 Kukatpally, Hyderabad","683 Hitech City, Hyderabad",mobile,card,2025-07-31 10:04:07.782100
+NEW0095,CUST0001,7784,"826 Park Street, Kolkata","826 Park Street, Kolkata",laptop,UPI,2025-08-01 08:22:46.782100
+NEW0096,CUST0067,46009,"537 Hinjewadi, Pune","485 Dadar, Mumbai",laptop,UPI,2025-07-30 02:24:29.782100
+NEW0097,CUST0077,29952,"257 Hadapsar, Pune","257 Hadapsar, Pune",laptop,UPI,2025-07-26 06:24:41.782100
+NEW0098,CUST0058,16947,"519 Adyar, Chennai","519 Adyar, Chennai",mobile,card,2025-07-12 15:03:52.782100
+NEW0099,CUST0023,1086,"94 HSR Layout, Bangalore","94 HSR Layout, Bangalore",mobile,COD,2025-07-19 14:09:01.782100
+NEW0100,CUST0080,5360,"197 Behala, Kolkata","197 Behala, Kolkata",laptop,COD,2025-07-31 02:31:44.782100

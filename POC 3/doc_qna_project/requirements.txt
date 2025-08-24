@@ -1,0 +1,26 @@
+# Core
+numpy
+pandas
+
+# File Handling
+pdfplumber
+python-docx
+openpyxl
+Pillow
+
+# OCR
+pytesseract
+
+# Embeddings + NLP
+sentence-transformers
+faiss-cpu
+chromadb
+
+# LLM Access
+openai
+transformers
+torch
+
+# UI (Optional)
+streamlit
+gradio
